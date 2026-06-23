@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mika Indica · Achadinhos de Beleza, Casa e Roupas</title>
+<meta name="description" content="Entre no grupo da Mika Indica e receba todo dia os melhores achadinhos de beleza, casa e roupas — com cupons exclusivos e promoções relâmpago." />
+<meta name="theme-color" content="#5B1E45" />
+<link rel="icon" href="logo.png" />
+<!-- Open Graph / compartilhamento -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mika Indica · Achadinhos todo dia" />
+<meta property="og:description" content="Cupons exclusivos, promoções relâmpago e curadoria de beleza, casa e roupas. Entre no grupo!" />
+<meta property="og:image" content="logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --plum:#5B1E45; --mag:#E64A86; --coral:#FF7E6B; --cream:#FFF6EF; --paper:#FFFFFF;
+    --gold:#F4C24B; --ink:#34232E; --muted:#7C6A74;
+    --beleza:#E64A86; --casa:#2FA98E; --roupas:#7B5BD6; --wa:#1FbA57;
+    --shadow:0 18px 50px rgba(91,30,69,.16);
+    --radius:24px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Poppins',system-ui,sans-serif;color:var(--ink);
+    background:
+      radial-gradient(1200px 520px at 50% -8%, rgba(230,74,134,.20), transparent 60%),
+      linear-gradient(180deg,#FBE9F1 0%, var(--cream) 38%, var(--cream) 100%);
+    min-height:100vh;line-height:1.5;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:22px 20px 120px}
+  a{color:inherit}
+
+  /* ---- signature: deal ribbon ---- */
+  .ribbon{overflow:hidden;border-radius:999px;background:var(--plum);color:#fff;margin:14px 0 0}
+  .ribbon .track{display:inline-flex;gap:0;white-space:nowrap;padding:9px 0;animation:slide 22s linear infinite}
+  .ribbon span{font-weight:600;font-size:13px;letter-spacing:2px;padding:0 16px;text-transform:uppercase;opacity:.95}
+  .ribbon span::after{content:"✦";margin-left:32px;color:var(--gold)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---- hero ---- */
+  .hero{text-align:center;padding:26px 6px 6px}
+  .logo{width:128px;height:128px;border-radius:30px;box-shadow:var(--shadow);display:block;margin:0 auto 18px}
+  .eyebrow{display:inline-block;font-weight:600;font-size:12px;letter-spacing:3px;text-transform:uppercase;
+    color:var(--mag);background:#fff;border:1px solid #F3D3E1;padding:6px 14px;border-radius:999px}
+  h1{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:38px;line-height:1.08;color:var(--plum);margin:16px 0 10px}
+  h1 em{font-style:italic;color:var(--mag)}
+  .lead{font-size:16px;color:var(--muted);max-width:21em;margin:0 auto}
+
+  /* ---- categories ---- */
+  .cats{display:flex;gap:8px;justify-content:center;margin:20px 0 4px;flex-wrap:wrap}
+  .cat{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;background:var(--paper);
+    border-radius:999px;padding:8px 15px;box-shadow:0 4px 14px rgba(91,30,69,.08)}
+  .dot{width:10px;height:10px;border-radius:50%}
+
+  /* ---- primary CTA card ---- */
+  .card{background:var(--paper);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 20px;margin-top:22px}
+  .benefits{list-style:none;display:grid;gap:12px;margin:4px 0 20px}
+  .benefits li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+  .benefits .ic{flex:0 0 28px;height:28px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:15px}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:11px;width:100%;
+    background:var(--wa);color:#fff;font-weight:700;font-size:19px;text-decoration:none;
+    padding:18px;border-radius:16px;box-shadow:0 12px 26px rgba(31,186,87,.40);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .cta:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(31,186,87,.5)}
+  .cta:active{transform:translateY(0)}
+  .cta svg{width:25px;height:25px;flex:0 0 auto}
+  .reassure{text-align:center;font-size:13px;color:var(--muted);margin-top:12px}
+  .reassure b{color:var(--ink);font-weight:600}
+
+  /* ---- how it works ---- */
+  .how{margin-top:30px}
+  .how h2{font-family:'Fraunces',serif;font-weight:600;font-size:22px;color:var(--plum);text-align:center;margin-bottom:16px}
+  .steps{display:grid;gap:12px}
+  .step{display:flex;gap:14px;align-items:center;background:var(--paper);border-radius:16px;padding:14px 16px;box-shadow:0 4px 14px rgba(91,30,69,.07)}
+  .step .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--plum);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+  .step p{font-size:14.5px}
+  .step b{color:var(--plum)}
+
+  /* ---- socials ---- */
+  .socials{margin-top:28px;text-align:center}
+  .socials .t{font-size:13px;color:var(--muted);margin-bottom:12px}
+  .srow{display:flex;gap:10px;justify-content:center}
+  .soc{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border-radius:14px;padding:11px 16px;
+    font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 14px rgba(91,30,69,.08)}
+  .soc svg{width:18px;height:18px}
+
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+
+  /* ---- sticky mobile CTA ---- */
+  .sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg,rgba(255,246,239,0), var(--cream) 32%);z-index:20;display:flex;justify-content:center}
+  .sticky .cta{max-width:480px}
+
+  /* focus + motion */
+  a:focus-visible,.cta:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+  @media (prefers-reduced-motion: reduce){.ribbon .track{animation:none}}
+  @media (min-width:520px){ h1{font-size:42px} }
+</style>
+</head>
+<body>
+  <main class="wrap">
+
+    <div class="ribbon" aria-hidden="true">
+      <div class="track">
+        <span>Cupons exclusivos</span><span>Promoções relâmpago</span><span>Beleza</span><span>Casa</span><span>Roupas</span><span>Frete grátis</span>
+        <span>Cupons exclusivos</span><span>Promoções relâmpago</span><span>Beleza</span><span>Casa</span><span>Roupas</span><span>Frete grátis</span>
+      </div>
+    </div>
+
+    <header class="hero">
+      <img class="logo" src="logo.png" width="128" height="128" alt="Mika Indica" />
+      <span class="eyebrow">Achadinhos que eu indico</span>
+      <h1>Os melhores achadinhos, <em>garimpados todo dia</em>.</h1>
+      <p class="lead">Beleza, casa e roupas com preço que cabe no bolso — direto no seu WhatsApp.</p>
+    </header>
+
+    <div class="cats">
+      <span class="cat"><span class="dot" style="background:var(--beleza)"></span>Beleza</span>
+      <span class="cat"><span class="dot" style="background:var(--casa)"></span>Casa</span>
+      <span class="cat"><span class="dot" style="background:var(--roupas)"></span>Roupas</span>
+    </div>
+
+    <section class="card" aria-labelledby="entrar">
+      <ul class="benefits">
+        <li><span class="ic" style="background:var(--mag)">%</span><span><b>Cupons exclusivos</b> que só quem está no grupo recebe.</span></li>
+        <li><span class="ic" style="background:var(--coral)">⚡</span><span><b>Promoções relâmpago</b> — avisadas na hora, antes de acabar.</span></li>
+        <li><span class="ic" style="background:var(--casa)">★</span><span><b>Curadoria de verdade:</b> eu testo e separo só o que vale.</span></li>
+      </ul>
+      <a class="cta" id="entrar" href="https://chat.whatsapp.com/CAkrHllqbfqAuc0TExuCph" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7.7.7-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.3C5.2 9.6 10 4.8 16 4.8S26.8 9.6 26.8 15 22 24.8 16 24.8z"/></svg>
+        Entrar no grupo grátis
+      </a>
+      <p class="reassure"><b>Grátis</b> · sem spam · você sai quando quiser</p>
+    </section>
+
+    <section class="how">
+      <h2>Como funciona</h2>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><p>Você <b>entra no grupo</b> em um toque, pelo botão acima.</p></div>
+        <div class="step"><span class="n">2</span><p>Todo dia eu posto os <b>achadinhos</b> com o melhor preço.</p></div>
+        <div class="step"><span class="n">3</span><p>Gostou? É só <b>tocar no link</b> e comprar com segurança no app.</p></div>
+      </div>
+    </section>
+
+    <section class="socials">
+      <p class="t">Me acompanhe também por aqui</p>
+      <div class="srow">
+        <a class="soc" href="https://instagram.com/mikaela_zaccarosantana" target="_blank" rel="noopener" style="color:var(--mag)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.43.4.69.83.91 1.4.17.43.36 1.07.42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.22.6-.48 1-.9 1.4-.4.43-.83.69-1.4.91-.43.17-1.07.36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.48-1.4-.9-.43-.4-.69-.83-.91-1.4-.17-.43-.36-1.07-.42-2.2C2.21 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .9-1.4.4-.43.83-.69 1.4-.91.43-.17 1.07-.36 2.2-.42C8.4 2.21 8.8 2.2 12 2.2zm0 3.5A6.3 6.3 0 1 0 18.3 12 6.3 6.3 0 0 0 12 5.7zm0 10.4A4.1 4.1 0 1 1 16.1 12 4.1 4.1 0 0 1 12 16.1zm6.5-10.9a1.47 1.47 0 1 0 1.48 1.47A1.47 1.47 0 0 0 18.5 5.2z"/></svg>
+          Instagram
+        </a>
+        <a class="soc" href="https://tiktok.com/@mika_1ndica" target="_blank" rel="noopener" style="color:var(--ink)">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.3 2 1.5 3.6 3.5 3.9v2.5c-1.3.1-2.5-.3-3.6-1v5.9c0 3.3-2.7 6-6 6s-6-2.7-6-6 2.7-6 6-6c.3 0 .6 0 .9.07v2.6a3.4 3.4 0 1 0 2.5 3.3V3h2.2z"/></svg>
+          TikTok
+        </a>
+      </div>
+    </section>
+
+    <footer>© Mika Indica · achadinhos com carinho</footer>
+  </main>
+
+  <div class="sticky">
+    <a class="cta" href="https://chat.whatsapp.com/CAkrHllqbfqAuc0TExuCph" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3z"/></svg>
+      Entrar no grupo grátis
+    </a>
+  </div>
+</body>
+</html>
